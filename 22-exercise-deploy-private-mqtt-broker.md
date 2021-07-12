@@ -323,25 +323,25 @@ Running the Python Virtual Disk Server in the Virtual machine will significantly
 1. Clone the Cloud Enabled Altair project to the Virtual machine.
 
     ```bash
-    cd ~/ && git clone --depth 1 https://github.com/gloveboxes/Cloud-Enabled-Altair-on-Azure-Sphere.git
+    cd ~/ && git clone --depth 1 https://github.com/AzureSphereCloudEnabledAltair8800/AzureSphereCloudEnabledAltair8800.emulator.git Altair8800Emulator
     ```
 
 ### Step 13: Autostart the Virtual Disk Server
 
     ```
-    sudo chmod 744 ~/Cloud-Enabled-Altair-on-Azure-Sphere/AltairPY_virtual_disk_server/pyvdisk.sh
+    sudo chmod 744 ~/Altair8800Emulator/AltairPY_virtual_disk_server/pyvdisk.sh
     ```
 
 1. Copy the Python Virtual Disk Server into the /opt directory.
 
     ```bash
-    sudo cp -r ~/Cloud-Enabled-Altair-on-Azure-Sphere/AltairPY_virtual_disk_server /opt/pyvdisk
+    sudo cp -r ~/Altair8800Emulator/AltairPY_virtual_disk_server /opt/pyvdisk
     ```
 
 1. Install the startup service
 
     ```bash
-    sudo cp ~/Cloud-Enabled-Altair-on-Azure-Sphere/AltairPY_virtual_disk_server/pyvdisk.service /etc/systemd/system
+    sudo cp ~/Altair8800Emulator/AltairPY_virtual_disk_server/pyvdisk.service /etc/systemd/system
     ```
 
 1. Reload systemd units.
