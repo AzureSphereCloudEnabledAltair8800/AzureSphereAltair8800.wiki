@@ -93,7 +93,6 @@ The  Altair on Azure Sphere project supports developer boards from Avnet and See
     set(AVNET TRUE "AVNET Azure Sphere Starter Kit Revision 1 ")
     # set(AVNET_REV_2 TRUE "AVNET Azure Sphere Starter Kit Revision 2 ")
     # set(SEEED_STUDIO_RDB TRUE "Seeed Studio Azure Sphere MT3620 Development Kit (aka Reference Design Board or rdb)")
-    # set(SEEED_STUDIO_MINI TRUE "Seeed Studio Azure Sphere MT3620 Mini Dev Board")
     ```
 
 4. Select your front panel configuration. Uncomment the **set** command that corresponds to your front panel configuration.  Ensure only one front panel configuration is enabled.
@@ -101,7 +100,8 @@ The  Altair on Azure Sphere project supports developer boards from Avnet and See
     ```text
     set(ALTAIR_FRONT_PANEL_NONE TRUE "Altair on Azure Sphere with no panel.")
     # set(ALTAIR_FRONT_PANEL_KIT TRUE "Altair front panel board")
-    # set(ALTAIR_FRONT_PANEL_CLICK TRUE "Altair front panel board using Click 4x4 keypad and Click 8x8 LED matrix")
+    # set(ALTAIR_FRONT_PANEL_CLICK TRUE "Avnet with the 4x4 keypad Click and  8x8 LED Click")
+    # set(ALTAIR_FRONT_PANEL_RETRO_CLICK TRUE "Avnet with Altair 8800 Retro Click")
     ```
 
 5. Save the **CMakeLists.txt** file. This will autogenerate the CMake cache.
