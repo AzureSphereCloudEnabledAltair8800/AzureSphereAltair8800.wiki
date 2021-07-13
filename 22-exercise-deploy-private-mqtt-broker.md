@@ -323,7 +323,7 @@ Running the Python Virtual Disk Server in the Virtual machine will significantly
 1. Clone the Cloud Enabled Altair project to the Virtual machine.
 
     ```bash
-    cd ~/ && git clone --depth 1 https://github.com/AzureSphereCloudEnabledAltair8800/AzureSphereCloudEnabledAltair8800.emulator.git Altair8800Emulator
+    cd ~/ && git clone --depth 1 https://github.com/AzureSphereCloudEnabledAltair8800/AzureSphereAltair8800.git Altair8800Emulator
     ```
 
 ### Step 13: Autostart the Virtual Disk Server
