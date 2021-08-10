@@ -51,15 +51,13 @@ You need to do the following:
 1. Claim your device.
 1. Configure networking for the device.
 
-
-
 The following [Quickstart: Install the Azure Sphere SDK for Linux](https://docs.microsoft.com/azure-sphere/install/install-sdk-linux?pivots=vs-code-linux&azure-portal=true) will step you through the process.
 
 ### Install the Git client for Linux
 
 The Git client is required to clone the Learning Path Labs and the Azure Sphere SDK Samples.
 
-```
+```bash
 sudo apt install git
 ```
 
@@ -146,14 +144,4 @@ The Peacock extension allows you to change the color of your Visual Studio Code 
 
 ```bash
 git clone --recurse-submodules --depth 1 https://github.com/AzureSphereCloudEnabledAltair8800/AzureSphereAltair8800.git
-```
-
-## Clone the Azure Sphere samples
-
-The Azure Sphere samples repository includes a tool required for listing Azure IoT Central network endpoints.
-
-Clone this repository into the same folder that you cloned the Azure Sphere Developer Learning Path into.
-
-```bash
-git clone --depth 1 https://github.com/Azure/azure-sphere-samples.git
 ```
