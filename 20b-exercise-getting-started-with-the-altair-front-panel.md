@@ -20,7 +20,7 @@ To access the Virtual Front panel you must be connected to the Altair emulator v
     * **d** = DEPOSIT
     * **dn** = DEPOSIT
     * **s** = SINGLE STEP
-1. If you wanted to load the three byte [Intel 8080 Jmp](resources/8080asm.pdf?azure-portal=true) at address 0x0100 then you would do the following:
+1. If you wanted to load the three byte [Intel 8080 Jmp](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/8080asm.pdf?azure-portal=true) at address 0x0100 then you would do the following:
     * Type **100000000** (0x0100) followed by Enter.
     * Type **e** for EXAMINE, followed by Enter to set the CPU current instruction pointer to address 0x0100.
     * Type **11000011** (The Intel 8080 opcode for Jmp) followed by Enter.
@@ -66,7 +66,7 @@ The top row of LEDs are the Altair status indicators. In **CPU STOP** mode, the 
 
 ### Loading an Intel 8080 opcode using the Click front panel
 
-Taking the same example as the virtual front panel. We are going to load the three byte [Intel 8080 Jmp](resources/8080asm.pdf?azure-portal=true) at address 0x0100.
+Taking the same example as the virtual front panel. We are going to load the three byte [Intel 8080 Jmp](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/8080asm.pdf?azure-portal=true) at address 0x0100.
 
 Follow along:
 
@@ -132,7 +132,7 @@ The top row of LEDs are the Altair status indicators. In **CPU STOP** mode, the 
 
 ### Loading an Intel 8080 opcode using the Click front panel
 
-Taking the same example as the virtual front panel. We are going to load the three byte [Intel 8080 Jmp](resources/8080asm.pdf?azure-portal=true) at address 0x0100.
+Taking the same example as the virtual front panel. We are going to load the three byte [Intel 8080 Jmp](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/8080asm.pdf?azure-portal=true) at address 0x0100.
 
 Follow along:
 
@@ -184,7 +184,7 @@ The Altair front panel board can be used with the Avnet Starter Kit and the Seee
 
 ### Loading an Intel 8080 opcode using the Altair front panel
 
-Taking the same example as the virtual front panel. We are going to load the three byte [Intel 8080 Jmp](resources/8080asm.pdf?azure-portal=true) at address 0x0100.
+Taking the same example as the virtual front panel. We are going to load the three byte [Intel 8080 Jmp](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/8080asm.pdf?azure-portal=true) at address 0x0100.
 
 Follow along:
 

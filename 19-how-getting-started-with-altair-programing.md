@@ -8,14 +8,14 @@ When you first start the Altair emulator, it boots up Altair BASIC and you can p
 
 The following are useful reference manuals for the Altair emulator:
 
-1. [Altair 8800 BASIC Reference Manual](MITS_Altair8800Basic4.1Reference_April1977.pdf?azure-portal=true)
-1. [Intel 8080 Assembly Language Programming Manual](resources/8080asm.pdf?azure-portal=true)
+1. [Altair 8800 BASIC Reference Manual](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/MITS_Altair8800Basic4.1Reference_April1977.pdf?azure-portal=true)
+1. [Intel 8080 Assembly Language Programming Manual](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/8080asm.pdf?azure-portal=true)
 1. [CP/M Reference Manual](http://www.cpm.z80.de/manuals/cpm22-m.pdf)
-1. [Microsoft Basic 80](resources/Microsoft_BASIC-80.pdf?azure-portal=true)
-1. [BDS C User's Guide](resources/BDS_C_Compiler.pdf?azure-portal=true)
-1. [Microsoft MACRO-80 Assembler](resources/Microsoft M80 Assembler.pdf?azure-portal=true)
-1. [Microsoft LINK-80 Loader](resources/Microsoft L80 Linker.pdf?azure-portal=true)
-1. [Word-Master user's guide](resources/Word-Master_Manual.pdf?azure-portal=true)
-1. [CP/M BDOS System Calls](resources/CP_M_information_archive_BDOS_system_calls.pdf)
+1. [Microsoft Basic 80](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/Microsoft_BASIC-80.pdf?azure-portal=true)
+1. [BDS C User's Guide](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/BDS_C_Compiler.pdf?azure-portal=true)
+1. [Microsoft MACRO-80 Assembler](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/Microsoft_M80_Assembler.pdf?azure-portal=true)
+1. [Microsoft LINK-80 Loader](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/Microsoft_L80_Linker.pdf?azure-portal=true)
+1. [Word-Master user's guide](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/Word-Master_Manual.pdf?azure-portal=true)
+1. [CP/M BDOS System Calls](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/CP_M_information_archive_BDOS_system_calls.pdf)
 
 In the following exercise you learn how to write your first Altair BASIC application, and how to start CP/M and write applications in Basic, C, and Assembler.

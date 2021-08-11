@@ -115,7 +115,7 @@ To quit Basic type
 system
 ```
 
-For more information on Microsoft Basic refer to the [Microsoft Basic 80](resources/Microsoft_BASIC-80.pdf?azure-portal=true) reference guide.
+For more information on Microsoft Basic refer to the [Microsoft Basic 80](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/Microsoft_BASIC-80.pdf?azure-portal=true) reference guide.
 
 ## Word-Master Text Editor
 
@@ -125,7 +125,7 @@ To toggle between **Line input mode** and **Character input mode** press <kbd>ct
 
 ![Altair Web Terminal Architecture ](media/word-master-character-mode.png)
 
-View the [Word-Master user's guide](resources/Word-Master_Manual.pdf?azure-portal=true).
+View the [Word-Master user's guide](https://github.com/AzureSphereCloudEnabledAltair8800/Altair8800.manuals/blob/master/Word-Master_Manual.pdf?azure-portal=true).
 
 The following is a summary of the ctrl characters used by Word-Master sourced from the [Experiencing the Altair 8800](https://glasstty.com/?p=1235) blog.
 
